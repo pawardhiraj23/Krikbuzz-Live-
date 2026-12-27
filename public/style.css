@@ -1,0 +1,50 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',Arial}
+body{background:linear-gradient(135deg,#020617,#1e1b4b,#065f46,#7c2d12);background-size:400% 400%;animation:bg 10s infinite;color:#fff;min-height:100vh;perspective:1600px}
+@keyframes bg{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+nav{background:rgba(0,146,112,.98);padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:100;box-shadow:0 10px 30px #000;flex-wrap:wrap;gap:10px}
+nav h1{font-size:28px;text-shadow:3px 3px 0 #000,0 0 25px #ffe600} nav h1 span{background:#ffe600;color:#000;padding:2px 10px;border-radius:10px;font-size:16px}
+nav button{background:#fff;color:#009270;border:none;padding:9px 15px;border-radius:25px;font-weight:800;cursor:pointer;transition:.3s}
+nav button:hover{transform:translateY(-3px) scale(1.05)} nav button.active{background:#ffe600;color:#000}
+.hero{text-align:center;padding:22px 15px}.hero h2{font-size:46px;text-shadow:0 5px 0 #000,0 0 30px #ffe600;animation:float 3s infinite}.hero p{font-size:18px;margin-top:8px}
+@keyframes float{50%{transform:translateY(-12px)}}
+.ball3d{font-size:100px;display:inline-block;animation:spin 3s linear infinite,float 2.5s ease-in-out infinite;filter:drop-shadow(0 20px 20px #000)}
+@keyframes spin{to{transform:rotateY(360deg)}}
+.marquee{background:#ffe600;color:#000;font-weight:900;padding:10px;border-radius:10px;margin:15px auto;max-width:900px;overflow:hidden;white-space:nowrap;animation:marq 12s linear infinite}
+@keyframes marq{from{transform:translateX(20px)}to{transform:translateX(-20px)}}
+.search{max-width:1100px;margin:0 auto;padding:0 15px}.search input{width:100%;padding:16px;border-radius:15px;border:3px solid #ffe600;font-size:18px;outline:none;box-shadow:0 10px 25px #000}
+.stats3d{display:flex;gap:12px;max-width:1100px;margin:18px auto;padding:0 15px;flex-wrap:wrap}
+.stat{flex:1;min-width:150px;background:rgba(255,255,255,.12);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.3);border-radius:15px;padding:16px;text-align:center;transform:translateZ(20px);transition:.3s}
+.stat:hover{transform:scale(1.05) translateZ(40px);background:rgba(255,230,0,.2)} .stat b{font-size:26px;color:#ffe600;display:block} .stat span{font-size:13px;opacity:.8}
+.container{max-width:1100px;margin:0 auto;padding:15px 15px 80px}
+.refresh{width:100%;padding:18px;background:linear-gradient(45deg,#ffe600,#ff9100);border:none;border-radius:15px;font-size:22px;font-weight:900;cursor:pointer;box-shadow:0 8px 0 #b45309,0 15px 30px #000}
+.refresh:active{transform:translateY(6px)}
+.sec{font-size:30px;margin:28px 0 12px;text-shadow:2px 2px 0 #000}
+.players{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.pcard{background:#fff;color:#111;border-radius:20px;overflow:hidden;box-shadow:0 15px 35px #000;transition:.4s;cursor:pointer;transform-style:preserve-3d}
+.pcard:hover{transform:scale(1.06) rotate(-1deg) translateZ(30px);box-shadow:0 25px 50px rgba(255,230,0,.6)}
+.pcard img{width:100%;height:230px;object-fit:cover;object-position:top;background:#ddd}
+.pcard .info{padding:14px}.pcard h3{font-size:20px}.pcard p{color:#666;font-size:14px}
+.pcard .stat2{display:flex;justify-content:space-between;margin-top:10px;background:#f1f5f9;padding:8px;border-radius:10px;font-size:13px;font-weight:700}
+.pcard .ai{margin-top:10px;background:linear-gradient(135deg,#1e1b4b,#7c3aed);color:#fff;padding:10px;border-radius:10px;font-size:13px}
+.pcard button{width:100%;margin-top:10px;padding:10px;background:#009270;color:#fff;border:none;border-radius:10px;font-weight:800;cursor:pointer}
+.card{background:#fff;color:#111;border-radius:22px;padding:24px;margin-top:20px;box-shadow:0 25px 50px #000;transform:rotateX(2deg);transition:.4s;animation:cardIn .6s both}
+.card:hover{transform:scale(1.03) translateZ(30px);box-shadow:0 30px 60px rgba(255,230,0,.5)}
+@keyframes cardIn{from{opacity:0;transform:translateY(60px) rotateX(20deg)}}
+.teams{display:flex;justify-content:space-between;align-items:center}.team{font-size:32px;font-weight:900}.score{font-size:22px;color:#009270;font-weight:800}
+.vs{background:#0f172a;color:#ffe600;width:70px;height:70px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;animation:pulse 1.2s infinite}
+@keyframes pulse{50%{transform:scale(1.15) rotate(10deg)}}
+.status{background:#ecfdf5;color:#009270;text-align:center;padding:12px;border-radius:12px;margin-top:15px;font-weight:800}
+.ai-box{background:linear-gradient(135deg,#1e1b4b,#7c3aed);color:#fff;padding:15px;border-radius:14px;margin-top:12px;border:2px solid #a78bfa}
+.ai-bar{height:12px;background:rgba(255,255,255,.3);border-radius:10px;margin:10px 0;overflow:hidden}.ai-fill{height:100%;background:linear-gradient(90deg,#ffe600,#22c55e);transition:1s;width:0%}
+.ai-comment{background:#fef3c7;padding:12px;border-radius:12px;margin-top:10px;font-weight:700;text-align:center;color:#000}
+.ai-extra{background:#0f172a;color:#fff;padding:14px;border-radius:14px;margin-top:10px}.ai-tip{background:#fef3c7;color:#000;padding:8px;border-radius:8px;margin-top:8px}
+.venue{text-align:center;color:#666;margin-top:10px}
+.videos{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:15px}.vcard{background:#000;border-radius:18px;padding:20px;text-align:center}.vthumb{font-size:70px;margin:10px}
+table{width:100%;background:#fff;color:#000;border-radius:18px;overflow:hidden;margin-top:15px}th{background:#009270;color:#fff;padding:12px}td{padding:12px;text-align:center}
+.news{background:#fff;color:#000;padding:18px;border-radius:18px;margin-top:15px}
+.aiChat{position:fixed;bottom:15px;right:15px;width:330px;background:#fff;color:#000;border-radius:18px;box-shadow:0 20px 50px #000;z-index:999;overflow:hidden}
+.aiHead{background:linear-gradient(45deg,#7c3aed,#009270);color:#fff;padding:13px;font-weight:900}.aiHead span{float:right;cursor:pointer}
+#chatBox{height:170px;overflow:auto;padding:12px;font-size:14px}.chat-a{background:#ecfdf5;padding:10px;border-radius:10px;margin-top:8px}.chat-q{background:#fef3c7;padding:10px;border-radius:10px;margin-top:8px}
+.chatIn{display:flex;padding:10px;gap:6px}.chatIn input{flex:1;padding:10px;border-radius:10px;border:1px solid #ddd}.chatIn button{background:#009270;color:#fff;border:none;padding:10px 14px;border-radius:10px;font-weight:800}
+#loading{text-align:center;font-size:24px;margin-top:30px;animation:pulse 1s infinite}
+.badge{background:red;color:#fff;padding:5px 14px;border-radius:20px;font-size:12px;font-weight:800}

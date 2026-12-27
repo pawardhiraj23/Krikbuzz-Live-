@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KRIKBUZZ LIVE PRO MAX - 3D AI</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<nav><h1>🏏 KRIKBUZZ LIVE <span>PRO MAX</span></h1><div class="navbtn">
+<button class="active" onclick="showTab('live',this)">🔴 LIVE</button>
+<button onclick="showTab('players',this)">⭐ PLAYERS</button>
+<button onclick="showTab('points',this)">📊 POINTS</button>
+<button onclick="showTab('news',this)">📰 NEWS</button>
+<button onclick="showTab('ai',this)">🤖 AI STUDIO</button>
+</div></nav>
+
+<div class="hero">
+<div class="ball3d">🏏</div>
+<h2>CRICKET KA MAHAKUMBH 🔥</h2>
+<p>Real Scores • AI Prediction • 3D Tilt • Player Photos • Fantasy • LIVE: <b id="cLive">0</b></p>
+<div class="marquee">🔥 KOHLI 82* • BUMRAH 4 WICKETS • RCB FINAL MADHE • AI PREDICTION ON • 🔥</div>
+</div>
+
+<div class="search"><input id="search" placeholder="🔍 Shodh - Kohli, Rohit, IND, MI..." onkeyup="renderAll()"></div>
+
+<div class="stats3d">
+<div class="stat"><b id="cLive2">0</b><span>LIVE MATCHES</span></div>
+<div class="stat"><b>🏆 IPL 2026</b><span>SEASON</span></div>
+<div class="stat"><b>🤖 AI ON</b><span>PREDICTION 92%</span></div>
+<div class="stat"><b>⭐ 8 STARS</b><span>PLAYERS</span></div>
+</div>
+
+<div class="container">
+<button class="refresh" onclick="loadAll()">🔄 REFRESH - REAL + AI SCORES</button>
+<div id="loading">⚡ AI Loading...</div>
+<div id="box"></div>
+<h2 class="sec">⭐ SUPERSTAR PLAYERS - PHOTO SAKAT</h2>
+<div class="players" id="players"></div>
+<h2 class="sec">🏆 TOP MOMENTS + VIDEOS</h2>
+<div class="videos"><div class="vcard"><div class="vthumb">▶️🏏</div><h3>Kohli 82* vs AUS</h3><p>12M Views • AI 9.9/10</p></div><div class="vcard"><div class="vthumb">▶️🔥</div><h3>Bumrah 4 Wickets</h3><p>8M Views • AI 9.7/10</p></div><div class="vcard"><div class="vthumb">▶️🏆</div><h3>RCB Final Win</h3><p>15M Views • AI 10/10</p></div></div>
+</div>
+
+<div class="aiChat">
+<div class="aiHead">🤖 AI CRICKET GURU - LIVE <span onclick="this.parentElement.parentElement.style.display='none'">X</span></div>
+<div id="chatBox"><div class="chat-a">🤖 Namaste! Mi AI Guru! Vichar - "Kohli kiti karel?" "Kon jinkel?" "Fantasy sang?"</div></div>
+<div class="chatIn"><input id="chatInput" placeholder="AI la vichar..."><button onclick="sendAI()">Send ➤</button></div>
+</div>
+
+<script src="app.js"></script>
+</body></html>
